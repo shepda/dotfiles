@@ -32,6 +32,7 @@
   "languages": {
     "JSONC": {
       "show_edit_predictions": true,
+      "format_on_save": "off",
     },
   },
   "terminal": {
